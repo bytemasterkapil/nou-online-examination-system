@@ -1,0 +1,157 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Oct 6, 2023, 12:02:51 PM
+    Author     : user
+*/
+
+/* Google Font CDN Link */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.outer {
+  background: -webkit-linear-gradient();
+  border-radius: 6px;
+  padding: 20px 60px 30px 40px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin-left: 4rem;
+  margin-right: 4rem;
+}
+.outer .content1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.outer .content1 .right-side {
+  width: 100%;
+  margin-left: px;
+}
+.content1 .right-side .topic-text {
+  font-size: 23px;
+  font-weight: 600;
+  color: #3e2093;
+}
+.right-side .input-box {
+  height: 55px;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.right-side .column {
+  height: 55px;
+  width: 100%;
+  margin: 12px 0;
+}
+.right-side .input-box input,
+.right-side .input-box textarea ,.right-side .column select{
+  height: 100%;
+  width: 500px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #f0f1f8;
+  border-radius: 6px;
+  padding: 0 15px;
+  resize: none;
+}
+.right-side .question-box {
+  min-height: 70px;
+}
+.right-side .column select{
+  min-height:55px;
+  color: #808080;
+  
+}
+
+.right-side .input-box textarea {
+  padding-top: 6px;
+}
+.right-side .button {
+  display: inline-block;
+  margin-top: 12px;
+}
+.right-side .button input[type="button"] {
+  color: #fff;
+  font-size: 18px;
+  outline: none;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #3e2093;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.right-side .button input[type="submit"] {
+  color: #fff;
+  font-size: 18px;
+  outline: none;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #F89B00;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button input[type="button"]:hover {
+  background: #703634;
+}
+
+.button input[type="submit"]:hover {
+  background: #703634;
+}
+
+
+@media screen and (max-width: 950px) {
+  .outer {
+    width: 90%;
+    padding: 30px 40px 40px 35px;
+  }
+  .outer .content1 .right-side {
+    width: 75%;
+    margin-left: 55px;
+  }
+  
+}
+@media  screen and (max-width: 820px) {
+  .outer {
+    margin: 40px 0;
+    height: 100%;
+  }
+  .outer .content1 {
+    flex-direction: column-reverse;
+  }
+  .outer .content1 .right-side {
+    width: 100%;
+    margin-left: 0;
+  }
+  .right-side .column form{
+      width:100px;
+  }
+  .right-side .column select{
+      width: 40%;
+  }
+}
+
+/* /// */
+@media screen and (max-width: 600px) {
+  .kapil{
+    display: none;
+  }
+}
+

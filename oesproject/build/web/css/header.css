@@ -1,0 +1,16 @@
+  @media only screen and (max-width: 600px) {
+    .headerp{
+      font-size: 22px;
+
+    }
+    .headerp1{
+        width: auto;
+
+
+    }
+    .logocenter{
+
+    padding-left: 30px;
+
+    }
+  }
